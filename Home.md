@@ -16,7 +16,9 @@ Welcome to the warcraft-in-ua.github.io wiki!
 > Advises about risks or negative outcomes of certain actions.
 
 
-<details>https://github.com/warcraft-in-ua/warcraft-in-ua.github.io/assets/171568860/1bb94995-c2e7-4832-a06b-a379b1cdb6b8</details> 
+<details>123</details> 
+
+https://github.com/warcraft-in-ua/warcraft-in-ua.github.io/assets/171568860/1bb94995-c2e7-4832-a06b-a379b1cdb6b8
 
 
 
