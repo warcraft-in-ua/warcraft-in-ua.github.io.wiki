@@ -17,3 +17,7 @@ Welcome to the warcraft-in-ua.github.io wiki!
 
 
 <details> lol</details> 
+
+https://github.com/warcraft-in-ua/warcraft-in-ua.github.io/assets/171568860/1bb94995-c2e7-4832-a06b-a379b1cdb6b8
+
+
